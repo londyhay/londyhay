@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>londyhay</title>
+</head>
+<body>
+  <h1>londyhay</h1>
+  <p>アプリの説明をここに書きます。</p>
+
+  <p id="msg"></p>
+  <a href="https://github.com/londyhay/introduction/releases/latest">
+    アプリをダウンロード(Android)
+  </a>
+  <p>※ インストール時に「提供元不明のアプリ」の許可が必要になる場合があります。</p>
+
+  <script>
+    if (!/Android/i.test(navigator.userAgent)) {
+      document.getElementById("msg").textContent =
+        "このアプリはAndroid専用です。Android端末でこのページを開いてください。";
+    }
+  </script>
+</body>
+</html>
